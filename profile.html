@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="main.css">
+  <style>
+    /* Smooth scrolling */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+</head>
+<body>
+    
+    <!-- Navbar -->
+    <h1 class="logo">Swastik's Portfolio</h1>
+    <nav class="navbar">
+    <div class="container">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#leetcode">LeetCode</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#socials">Socials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="container about-container">
+      <div class="about-img">
+        <img src="image.jpeg" alt="My Image"/>
+      </div>
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p >
+          Hi, I’m Swastik Dey. I’m a <strong>software developer</strong>, passionate about building tech projects, problem-solving, and creating impactful projects. 
+          Welcome to my portfolio where you can explore my work, achievements, and ways to connect with me.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LeetCode Section -->
+  <section id="leetcode" class="section leetcode">
+    <div class="container leetcode-container">
+      <h2>LeetCode Stats</h2>
+      <div class="leetcode-card" on="enlargeCard(this)">
+        <a href="https://leetcode.com/u/swastik_leetcode/"><img src="leetcode.png" alt="LeetCode Stats" class="leetcode-img" /></a>
+      </div>
+    </div>
+<br>
+<br>
+<br>
+    <div class="container leetcode-container">
+      <div class="leetcode-card" on="enlargeCard(this)">
+        <a href="https://www.geeksforgeeks.org/user/swastikdlocn/"><img src="gfg.png" alt="LeetCode Stats" class="leetcode-img" /></a>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="projects-list">
+        <div class="project-card">
+          <h3>FlaskBlog</h3>
+          <p><b>Full-Stack Blog Website</b> – <i>Python, Flask, HTML/ CSS, Bootstrap, SQLite</i><br>
+            Users can create account and post their thoughts and let other users to view them.</p>
+          <p>Implemented user authentication, profile picture uploads, and post <b>CRUD</b> operations using
+            Flask, SQLite, and WTForms, enhancing user interactivity and experience.</p>
+          <a href="https://flaskblog-0rih.onrender.com/home" target="_blank">Live Demo</a> | 
+          <a href="https://github.com/Swastikdey/flaskblog" target="_blank">GitHub Repo</a>
+        </div>
+        <div class="project-card">
+          <h3>Railway Reservation</h3>
+          <p><b>Railway Reservation System</b> – <i>Django, HTML, SQLite, Bootstrap</i><br>
+            A web-based platform that allows users to search, book, view user-specific booking history and manage train reservation</p>
+          <p>Contributed detailed <b>low-level designs (LLD)</b> including class diagrams and database schema,
+            ensuring maintainable architecture and smooth development workflow.</p>
+          <a href="https://github.com/Swastikdey/train-booking-django" target="_blank">GitHub Repo</a>
+        </div>
+        <!-- Add more projects as needed -->
+      </div>
+    </div>
+  </section>
+
+  <section id="techstack">
+    <div class="container">
+      <h2>Tech Stack</h2>
+    
+      <div class="tech-category">
+        <h3>Languages</h3>
+        <div class="tech-icons">
+          <div class="tech-item"><i class="devicon-python-plain colored"></i><p>Python</p></div>
+          <div class="tech-item"><i class="devicon-java-plain colored"></i><p>Java</p></div>
+          <div class="tech-item"><i class="devicon-html5-plain colored"></i><p>HTML</p></div>
+          <div class="tech-item"><i class="devicon-javascript-plain colored"></i><p>JavaScript</p></div>
+        </div>
+      </div>
+    
+      <div class="tech-category">
+        <h3>Web Frameworks</h3>
+        <div class="tech-icons">
+          <div class="tech-item"><i class="devicon-flask-original"></i><p>Flask</p></div>
+          <div class="tech-item"><i class="devicon-django-plain colored"></i><p>Django</p></div>
+        </div>
+      </div>
+    
+      <div class="tech-category">
+        <h3>Tools</h3>
+        <div class="tech-icons">
+          <div class="tech-item"><i class="devicon-git-plain colored"></i><p>Git</p></div>
+          <div class="tech-item"><i class="devicon-github-original"></i><p>GitHub</p></div>
+          <div class="tech-item"><i class="devicon-postman-plain colored"></i><p>Postman</p></div>
+          <div class="tech-item"><i class="devicon-vscode-plain colored"></i><p>VS Code</p></div>
+        </div>
+      </div>
+    
+      <div class="tech-category">
+        <h3>Databases</h3>
+        <div class="tech-icons">
+          <div class="tech-item"><i class="devicon-postgresql-plain colored"></i><p>PostgreSQL</p></div>
+          <div class="tech-item"><i class="devicon-sqlite-plain colored"></i><p>SQLite</p></div>
+        </div>
+      </div>
+    
+      <div class="tech-category">
+        <h3>Concepts</h3>
+        <div class="tech-icons">
+          <div class="tech-item"><i class="fas fa-code"></i><p>DSA</p></div>
+          <div class="tech-item"><i class="fas fa-cube"></i><p>OOP</p></div>
+          <div class="tech-item"><i class="fas fa-terminal"></i><p>Command Line</p></div>
+          <div class="tech-item"><i class="fab fa-linux"></i><p>Linux</p></div>
+          <div class="tech-item"><i class="fas fa-desktop"></i><p>Operating System</p></div>
+          <div class="tech-item"><i class="fas fa-network-wired"></i><p>Computer Network</p></div>
+          <div class="tech-item"><i class="fas fa-plug"></i><p>REST APIs</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- Social Media Section -->
+  <section id="socials">
+    <div class="container">
+    <h2>Connect with Me</h2>
+    <div class="social-links">
+      <a href="https://github.com/Swastikdey" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/swastik-dey-962698210/" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="mailto:youremail@example.com"><i class="fas fa-envelope"></i></a>
+      <a href="https://www.instagram.com/imaswastk/" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+  </section>
+  
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <form action="mailto:swastik.dey.2003@gmail.com" method="POST" enctype="text/plain">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Your Name. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Optional JS for enlarging LeetCode card -->
+  <script>
+     const sections = document.querySelectorAll(".section");
+
+function revealOnScroll() {
+  const triggerBottom = window.innerHeight * 0.85;
+  sections.forEach(sec => {
+    const rect = sec.getBoundingClientRect();
+    if (rect.top < triggerBottom) {
+      sec.classList.add("visible");
+    }
+  });
+}
+
+window.addEventListener("scroll", revealOnScroll);
+window.addEventListener("load", revealOnScroll);
+
+    function enlargeCard(card) {
+      card.classList.toggle("enlarged");
+    }
+  </script>
+
+</body>
+</html>
